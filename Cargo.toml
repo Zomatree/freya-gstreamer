@@ -1,0 +1,15 @@
+[package]
+name = "freya-gstreamer"
+version = "0.1.0"
+edition = "2024"
+
+[dependencies]
+freya = { version = "0.6.0-alpha.2", features = ["engine"] }
+gstreamer = "0.25.4"
+gstreamer-app = "0.25.2"
+gstreamer-video = "0.25.3"
+log = "0.4"
+async-channel = "2.5.0"
+yuv = { version = "0.8.20" }
+bytes = "1.12.2"
+generational-box = "0.7.10"
